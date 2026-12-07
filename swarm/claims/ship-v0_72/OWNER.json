@@ -1,0 +1,24 @@
+{
+  "lane": "ship-v0_72",
+  "owner": "freebuff",
+  "pid": null,
+  "writes": [
+    "live",
+    "tools",
+    "docs",
+    "promo",
+    "dist-desktop",
+    "_out/ship-v0_72",
+    "package.json",
+    "package-lock.json",
+    "README.md",
+    "ROADMAP.md",
+    "HANDOFF.md",
+    "SHIPPING_CHECKLIST.md",
+    "RELEASE_v0.72.md"
+  ],
+  "task": "v0.72: demonstrative tutorials, graph-line collisions as real constraints, tighter hull/lives, subtle-bug sleuthing; full ship",
+  "claimedAt": 1796654679056,
+  "heartbeat": 1796654679056,
+  "status": "working"
+}

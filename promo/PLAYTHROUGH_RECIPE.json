@@ -1,0 +1,49 @@
+{
+  "game": "EconLander",
+  "version": "0.59",
+  "recorder": "tools/record_take.mjs",
+  "utility": "D:/DPS Playthrough Utility/dps-playthrough",
+  "runSeed": 501622107,
+  "capture": {
+    "engine": "Playwright Chrome (headless)",
+    "transport": "CDP Page.startScreencast JPEG -> system ffmpeg image2pipe",
+    "inputFramerate": 60,
+    "viewport": "1280x720",
+    "audio": "none (screencast is video-only; the game's music system is audible in play, not in this MP4)",
+    "shortTake": "SHORT=1 node tools/record_take.mjs",
+    "fiveMinuteTake": "LONG=1 LONG_SECONDS=282 node tools/record_take.mjs",
+    "shortTakeResult": "4,473 frames, 74.54 s, errors: []; Amsterdam lander touchdown + Moon Patrol + wheel beat + R warp",
+    "fiveMinuteTakeResult": "16,833 frames, 293.08 s, errors: []; 6 warps, 2 landings, pause/Journey beat, drafts",
+    "shippedTakes": [
+      "EconLander_GameplayShort - Y8 Itch GameJolt 1280 x 720.mp4",
+      "EconLander_GameplayShort - Y8 960 x 720.mp4",
+      "EconLander_Gameplay - Y8 Itch GameJolt 1280 x 720.mp4",
+      "EconLander_Gameplay - Y8 960 x 720.mp4"
+    ],
+    "dryVerify": "DRY=1 node tools/record_take.mjs"
+  },
+  "tour": [
+    "title settle",
+    "splash page 1",
+    "contents page",
+    "splash page 2",
+    "splash back (Z)",
+    "title (Esc)",
+    "hangar",
+    "launch leg 1 (Amsterdam 1602, lander)",
+    "mixed human-shaped flight beats",
+    "pause / Journey save beat",
+    "draft between legs",
+    "next leg",
+    "end on live play"
+  ],
+  "notes": [
+    "Inputs are the real keyboard path in live/js/core/input.js; no state is injected except the documented run seed.",
+    "CDP emits roughly 60 frames per second. Muxing at 30 doubled the duration and made every move look slow; the recipe uses 60.",
+    "The 4:3 copy is a 960x720 scale of the 16:9 master.",
+    "The short and five-minute takes are separate files. The short is not evidence for the five-minute requirement.",
+    "Both v0.57 takes recorded with zero page errors; the old drawImage teardown did not reproduce.",
+    "The short take includes a real first-pad landing (score +28) and a middle-wheel chart-lens beat, so the success state and the lens are in the video, not only the still deck.",
+    "Moon Patrol is sampled with jump/shoot beats; the wheel is a chart lens and is not used as a movement key."
+  ]
+}

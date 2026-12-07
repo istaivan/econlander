@@ -1,0 +1,56 @@
+{
+  "name": "econlander",
+  "version": "0.72.0",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:dir": "electron-builder --win --dir",
+    "serve": "node tools/serve.mjs",
+    "smoke": "node tools/playtest.mjs",
+    "modes": "node tools/modetest.mjs"
+  },
+  "keywords": [
+    "phaser",
+    "vector",
+    "arcade",
+    "economic-history",
+    "jam"
+  ],
+  "author": "Douglas P. Stoothoff",
+  "license": "ISC",
+  "description": "EconLander — a 2D vector market-history arcade for Cozy AI 2D Sandbox",
+  "type": "module",
+  "dependencies": {
+    "playwright-core": "^1.65.2"
+  },
+  "devDependencies": {
+    "electron": "43.2.0",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.stoothoff.econlander",
+    "productName": "EconLander",
+    "copyright": "© 2026 Douglas P. Stoothoff",
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "files": [
+      "desktop/**/*",
+      "live/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "**/*.opus"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "desktop/icon.ico"
+    },
+    "portable": {
+      "artifactName": "EconLander-v0_72-win-portable.exe"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_comment": [
+    "First choice: `node swarm/watch.mjs --cli <id>` reads a built-in adapter from swarm/adapters.mjs.",
+    "Run `node swarm/watch.mjs --cli list` for the ids on this machine.",
+    "This file is only for a CLI with no adapter yet, or for pinning a one-off JSONL file.",
+    "Copy to swarm/agents.json; the monitor is read-only and never writes the source CLI's tree.",
+    "kind=jsonl accepts any JSONL log whose lines carry timestamp/time/ts, a msg/message/event/type,",
+    "and optional step, tool/toolName, duration, file/path, outputType. If a CLI uses different",
+    "field names, write a 10-line normalizer that emits this shape; do not patch the monitor.",
+    "messages is optional: a JSON array or JSONL of {role:'user', timestamp, content}.",
+    "Paid or free makes no difference to the monitor; the jam's $0 rule is a separate constraint."
+  ],
+  "sources": [
+    {
+      "name": "freebuff",
+      "kind": "freebuff"
+    },
+    {
+      "name": "claude-code",
+      "kind": "jsonl",
+      "log": "~/.claude/projects/<project-slug>/<session-id>.jsonl",
+      "messages": ""
+    },
+    {
+      "name": "codex",
+      "kind": "jsonl",
+      "log": "~/.codex/sessions/<date>/rollout-<session>.jsonl",
+      "messages": ""
+    },
+    {
+      "name": "generic",
+      "kind": "jsonl",
+      "log": "<path-to-any-jsonl-log>",
+      "messages": "<optional-path-to-user-prompts.json>"
+    }
+  ]
+}

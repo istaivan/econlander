@@ -1,0 +1,4 @@
+TANDEM v0.69.0 — 2026-12-07T04:59:07.463Z
+[20:59:07] preflight exit=0 :: v0.69.0 · 5/5 artifacts · 8 lanes · 5 agents · packager idle (1/8)
+[20:59:07] doc-truth exit=0 :: Current-state hits: 14 (2/8)
+[PRE-NOTE: TIME-INTENSIVE] promo starting next (52-image ffprobe pixel audit + cross-version hash scan) ... (upcoming 3/8)

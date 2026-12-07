@@ -1,0 +1,58 @@
+# --- gitrepadd ---
+# Measured rules. Files stay on disk; they are not deleted. See D:\DPS GitRepADD\GITREPADD_PLAYBOOK.md
+node_modules/
+dist-desktop/
+_out/
+**/Intermediate/
+**/Binaries/
+**/DerivedDataCache/
+**/Saved/
+**/.vs/
+__pycache__/
+*.zip
+*.exe
+*.7z
+*.mp4
+*.mov
+*.mp3
+*.ogg
+*.log
+*.partial
+*.partial-FAILED
+dist-v*/
+**/_capture*/
+**/_release*/
+**/_runtime*/
+**/_smoke*/
+**/_perf/
+**/DerivedData/
+.env
+.env.*
+*.pem
+id_rsa
+id_rsa.pub
+prior versions/
+back issues/
+back-issues/
+promo/v0.52/
+promo/v0.53/
+promo/v0.54/
+promo/v0.50/
+promo/v0.55/
+promo/v0.56/
+promo/v0.57/
+promo/v0.58/
+promo/v0.59/
+promo/v0.60/
+promo/v0.61/
+promo/v0.62/
+promo/v0.63/
+promo/v0.64/
+promo/v0.65/
+promo/v0.66/
+promo/v0.67/
+promo/v0.68/
+promo/v0.69/
+promo/v0.70/
+promo/v0.71/
+# --- end gitrepadd ---

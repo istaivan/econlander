@@ -1,0 +1,132 @@
+0867	institutions	Theory Versus Application IV	NovemDeka
+0577	bubbles	Whimsy Number 1 (Alpha Remaster)	ŠalāšEšrā
+0587	bubbles	Why Are You Malfunctioning (Whimsy #2)	Rhombus
+0654	bubbles	Whimsy Number 4	Hexa
+1027	gold	Niquisilma Rácinaamillë (Frog’s Silver Light of the Erased City)	Mъdrъ / Mudru
+0675	deflation	Ballad Of The Listless	Hexa
+1108	bubbles	The Jade Server Is Dreaming	Kantakainen
+1026	crashes	Ethereal Tsavoritic Raxëlutta	Mъdrъ / Mudru
+1082	volatility	Oh That's Really Not Good	Strastьnъ / Strastĭnŭ
+1036	derivatives	Fair-Weather Friend	—
+1001	arbitrage	Complete And Utter Dog-Ship (Weekend Version)	Věrьnъ
+0600	forex	(Well I Guess) Maybe I'll Bribe Her With Some Fruit (Extended)	Rhombus
+1152	interest	As The Starlings Were Farbling	Neldë
+0973	regulation	To Rule There A Realm	Tišēešrā
+0877	fiscal	Nirnaeth Arnoediad Part II (From Linking Up To The Final Retr…	NovemDeka
+0996	tax	Tale Of Edgar And Barozek 02 - Barozek Trains Under Krodar Th…	Věrьnъ
+0639	trade	Be More Worried If She Says Yes (Extended)	Penta
+0648	speculation	Exchange Nocturne 0648	—
+0633	sentiment	Exchange Nocturne 0633	—
+0629	inequality	Exchange Nocturne 0629	—
+0667	wealth	Exchange Nocturne 0667	—
+0622	debt	Exchange Nocturne 0622	—
+0665	banking	Exchange Nocturne 0665	—
+0612	regulation	Exchange Nocturne 0612	—
+0936	liquidity	Oyayubi Shifuto - 親指シフト - thumb shift keyboard - Copy	Ḫamišešrā
+1103	bitcoin	Mermaid With Elk	Kantakainen
+1055	gametheory	Thalassix The Mermaid Queen	Naděžnъ
+1035	econometrics	River Qix Waterfall	Směrěnъ
+0599	securitization	Upside To Manlet Existence (Extended)	Rhombus
+1046	institutions	Ferromagnetic Frolic	Naděžnъ
+0647	liquidity	The Glorious Battle	Penta
+0661	leverage	Exchange Nocturne 0661	—
+1043	credit	Spring's Promise	Naděžnъ
+0574	inflation	Brother And Sister, Crowned	—
+1114	hyperinflation	Dwarvenhome	Impressions Imagination 4
+0681	sentiment	Cool Boss Room Story Bro 1	Hexa
+1000	debt	The Long Reckoning	End Titles
+0810	crashes	Platypus (Alpha Remaster)	Strastьnъ / Strastĭnŭ
+0840	volatility	Hunting For Licallo	SepteDeka
+0912	derivatives	Inexorable Death Snail for Spooky Tune Jam 2024	ŠinEšrā
+0967	gametheory	Copsean Murmur Shade sub for Music Composer Jam #1	SamāššEšrā
+1068	forex	Vladyčьstva Nevidęštaa 02 (Prědělъ Sъvězdьnъ)	Cělъ / Chelovek
+1069	interest	Vladyčьstva Nevidęštaa 03 (Kъnězьstvo Věčьnoe)	Cělъ / Chelovek
+1074	centralbank	Mi Laitalessë Alta Ekkaio (In Praise Of Great Ekkaia)	Cělъ / Chelovek
+1076	fiscal	Perseverance 1	Cělъ / Chelovek
+1017	tax	Pufferfish Tide Stroll	Mъdrъ / Mudru
+1121	trade	Anguirel	Minë
+1038	speculation	Oubliette Echoes Of The Twenty-Two	Směrěnъ
+0866	sentiment	The Myth Is That There's Civilians	NovemDeka
+0660	inequality	Ephemerality	Hexa
+0870	wealth	積ん読 (Tsundoku)	NovemDeka
+0764	debt	Barefoot Freeze	HenDeka
+0892	banking	Artificial Boredom	Ištešrā
+0817	regulation	Amorphous Yang Energy	QuinDeka
+0916	gold	The Death Knight - Intro	ŠalāšEšrā
+0805	bitcoin	I Guess We'll Go This Way	QuattuorDeka
+0974	gametheory	Prologue - Annael Recounts to Tuor the Long Peace	—
+1031	hyperinflation	Age & Treachery_03 Footprints In The Fog	Směrěnъ
+0847	bubbles	Dream Of The Octopi	SepteDeka
+0651	institutions	Back To The Edge (Alpha Remaster)	ErbEšrā
+1117	liquidity	Rooster In The Henhouse	Minë
+1144	leverage	Crab Priest Of The Microwave Horizon	Atta
+0879	credit	Phragmites	Ešrā
+0948	inflation	A Serious Case Of λογολωβητής (Logolōbētēs)	ŠeššEšrā
+0686	hyperinflation	Who Knew I Could Make As Much As Picking Strawberries	Hepta
+1137	deflation	Hamiltonian	Atta
+0998	bubbles	Tale Of Edgar And Barozek 04 - Rendezvous At Carina's & Showd…	Věrьnъ
+0801	crashes	The Needle Never Moves Until It Does	QuattuorDeka
+0819	volatility	Ritual Of The Gnoll Shaman	QuinDeka
+0649	derivatives	Just A Little Stroll	Penta
+0811	arbitrage	February Doldrums (In The Chute)	QuinDeka
+0685	forex	Troublesome Rapids	Hepta
+1049	debt	Smells Like Terran Spirit I - The Governors Of All Forty-Eigh…	Naděžnъ / Nadezhn
+1077	centralbank	Disconnect	Cělъ / Chelovek
+0673	fiscal	Reflections	Hexa
+1093	crashes	Disaster Of The Gladden	Milostivъ / Milostivŭ
+0590	trade	Nite Prowl	OctoDeka & Earlier
+1032	speculation	Age & Treachery_04 Back From The Brine	Směrěnъ
+0690	sentiment	Dawn Prowl	Hepta
+1087	inequality	Mirror Fall OST 02 - Getting Spicy	Milostivъ / Milostivŭ
+1105	wealth	Blah-Blah-Blah-Blah-Sixty	Kantakainen
+1088	debt	Mirror Fall OST 03 - Fanfare Of Plummet	Milostivъ / Milostivŭ
+1141	banking	Tailrace Medley	Atta
+0997	regulation	Tale Of Edgar And Barozek 03 - Orders From King Granitecrushe…	Věrьnъ
+1092	gold	The Custodian's Good Riddance	Milostivъ / Milostivŭ
+0684	bitcoin	Heady Enigma	Hexa
+0658	gametheory	Memory Hole	Hexa
+0657	econometrics	The Drums Answer	Hexa
+1029	securitization	Age & Treachery_01 Knots Of Deceit	Směrěnъ
+0712	institutions	The Founder Departs For The New Colony	—
+1033	liquidity	Errantry Just Doesn't Last	Směrěnъ
+0904	leverage	Crypt Of The Necrodancer Boss Battle	SinEsra
+0947	credit	Nirnaeth Arnoediad Part III (Fingon Slain By Gothmog - Last S…	ŠeššEšrā
+0668	inflation	Rumble For A Sweaty Ghost	Hexa
+0619	hyperinflation	Empty Grail	Penta
+0878	deflation	In The Zone	Ešrā
+0903	bubbles	Magical Space Suit - 04 - Nebular Emporium	Ištešrā
+0585	crashes	If He Had These Clues, He'd Be Running The Laundromat By Now	Rhombus
+0671	volatility	Rolling Tiara	Hexa
+0884	derivatives	Life Of Rixlor — Battle Of The Lava	Life Of Rixlor
+0635	arbitrage	Other Duties As Assigned (July '23 Mix)	Penta
+0750	forex	Marching Out To The Fords	—
+0900	interest	Magical Space Suit - 01 - Introduction	Ištešrā
+1051	liquidity	Smells Like Terran Spirit III - Zenith Of The Celestial Clock…	Smells Like Terran Spirit - EP
+0611	fiscal	The Great March	—
+1064	tax	Melty Balrog (60sec)	Drьzъkъ / Drŭzŭkŭ
+0679	trade	The Worm Felled — Now Comes The Night	—
+1034	speculation	Assembly OpCodes March (60sec)	Assembly OpCodes March (60sec) submission for Tiny Music Jam #2 hosted by Aurora595 for Itch.IO September 2025 - Single
+0816	sentiment	Laundromat III	QuinDeka
+0664	inequality	Summer Ennui	Hexa
+1125	wealth	Observatory Nocturne 04	Minë
+0939	debt	First Light Over The Western Ridges	ŠeššEšrā
+1124	banking	Observatory Nocturne 03	Minë
+0637	regulation	Tol-In-Gaurhoth	—
+1107	gold	Five Hands' Aisholm Guildhouse	Kantakainen
+1086	bitcoin	Mirror Fall OST 01 - Sunny Skies	Milostivъ / Milostivŭ
+1123	gametheory	Observatory Nocturne 02	Minë
+0882	regulation	Life Of Rixlor — Meeting Takalu, Learning The Fire Tactic	Life Of Rixlor
+0888	securitization	Life Of Rixlor - 07 - Going Home	Ešrā
+1127	institutions	Observatory Nocturne 06	Minë
+0885	regulation	Life Of Rixlor - 04 - Learning The Water Tactic	Ešrā
+0636	leverage	The Quest Of The Stone	—
+0901	credit	Magical Space Suit - 02 - Routine Repairs	Ištešrā
+0887	inflation	Life Of Rixlor - 06 - Demigods Don't Need Counselors	Ešrā
+1130	hyperinflation	Observatory Nocturne 09	Minë
+0883	deflation	Life Of Rixlor — Battle Of The Rains	Life Of Rixlor
+1132	bubbles	Observatory Nocturne 11	Minë
+1056	crashes	Exchange Nocturne 1056	Drьzъkъ / Drŭzŭkŭ
+0876	volatility	The First Charge	Unnumbered Tears
+1129	derivatives	Observatory Nocturne 08	Minë
+1128	arbitrage	Observatory Nocturne 07	Minë
+0881	forex	Life Of Rixlor - 00 - Introduction	Ešrā

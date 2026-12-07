@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EconLander — shipping status</title>
+<style>
+:root{--bg:#05090c;--panel:#0b141a;--line:#1d3b45;--teal:#58d6d0;--amber:#f0b34a;--ink:#e8f1ef;--dim:#8fa6a8;--red:#ff6b6b;--green:#62e0a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 700px at 60% -10%,#0e2b31,var(--bg));color:var(--ink);font:14px/1.5 ui-monospace,Consolas,monospace;padding:28px}
+.wrap{max-width:1080px;margin:auto}.head{display:flex;gap:20px;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:14px}
+h1{font-size:22px;letter-spacing:.12em;margin:0;color:var(--teal)}.sub{color:var(--dim);font-size:11px;letter-spacing:.08em}
+.pct{font-size:42px;color:var(--amber);line-height:1}.bar{height:14px;border:1px solid var(--line);margin:18px 0 8px;background:#04080a}.fill{height:100%;background:linear-gradient(90deg,#2a8b8b,var(--teal),var(--amber));transition:width .5s}
+.meta{display:flex;justify-content:space-between;color:var(--dim);font-size:11px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.card{background:var(--panel);border:1px solid var(--line);padding:11px 13px}
+.card h3{margin:0 0 3px;font-size:12px;letter-spacing:.05em}.card p{margin:0;color:var(--dim);font-size:11px}.ok{color:var(--green)}.no{color:var(--red)}
+.pill{display:inline-block;font-size:9px;border:1px solid currentColor;padding:1px 6px;margin-right:6px;letter-spacing:.1em}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:11px}td,th{border-bottom:1px solid #142b31;padding:6px 4px;text-align:left}th{color:var(--dim);font-weight:400}
+.note{margin-top:16px;color:var(--dim);font-size:11px;border-left:2px solid var(--amber);padding-left:12px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.head{flex-direction:column;align-items:flex-start}}
+</style></head><body><div class="wrap">
+<div class="head"><div><h1>ECONLANDER</h1><div class="sub">v0.72 SHIPPING STATUS · COZY AI 2D SANDBOX · DEC 2026</div></div><div class="pct" id="pct">—</div></div>
+<div class="bar"><div class="fill" id="fill" style="width:0"></div></div>
+<div class="meta"><span id="stamp">loading…</span><span>auto-refresh 5 s</span></div>
+<div class="grid" id="grid"></div>
+<table><thead><tr><th>LEDGER</th><th>SIZE</th></tr></thead><tbody id="sizes"></tbody></table>
+<div class="note" id="note"></div>
+</div>
+<script>
+const fmt=n=>n>1e9?(n/1073741824).toFixed(2)+' GB':(n/1048576).toFixed(1)+' MB';
+async function tick(){
+  try{
+    const r=await fetch('../docs/shipping-status.json?ts='+Date.now(),{cache:'no-store'});
+    const s=await r.json();
+    document.getElementById('pct').textContent=s.progress+'%';
+    document.getElementById('fill').style.width=s.progress+'%';
+    document.getElementById('stamp').textContent='scan '+new Date(s.generatedAt).toLocaleTimeString()+' · '+s.facts.dpsTracks+' DPS + '+s.facts.midi+' PD MIDI';
+    document.getElementById('grid').innerHTML=s.items.map(i=>'<div class="card"><h3><span class="pill '+(i.done?'ok':'no')+'">'+(i.done?'DONE':'OPEN')+'</span>'+i.label+'</h3><p>'+i.detail+'</p></div>').join('');
+    const sz=s.facts.sizes;
+    document.getElementById('sizes').innerHTML=[['node_modules',sz.nodeModules],['Ogg web',sz.ogg],['Opus desktop',sz.opus],['MIDI archive',sz.midi],['dist-desktop',sz.dist]].map(([k,v])=>'<tr><td>'+k+'</td><td>'+fmt(v)+'</td></tr>').join('');
+    document.getElementById('note').textContent=s.blockers.length?('Open gates: '+s.blockers.join(', ')+'. This page is generated from the files on disk, not from claims.'):'No open gates. Release is cuttable.';
+  }catch(e){document.getElementById('stamp').textContent='status file not reachable: '+e.message}
+}
+tick();setInterval(tick,5000);
+</script></body></html>

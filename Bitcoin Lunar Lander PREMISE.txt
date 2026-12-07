@@ -1,0 +1,140 @@
+JAM WEBSITE URL:
+
+https://itch.io/jam/cozy-ai-2d-sandbox-0-tools
+
+All AI tools must be zero cost during the jam.
+
+JAM WEBSITE FOLLOWS: "
+Skip to main content
+itch.ioitch.io logo
+Browse
+Developer Logs
+Jams
+Dashboard
+Feed99 new
+Community
+Search for games, jams, tags or creators
+
+
+exedexes1
+
+
+Cozy AI 2D Sandbox ($0 Tools)
+Hosted by Atomic.art · #CozyAISandbox
+21
+Joined
+1
+Entries
+OverviewSubmissionsCommunity3
+Submissions open from December 4th 2026 at 8:00 AM to December 7th 2026 at 11:59 AM
+Submissions due in
+2
+days
+13
+hours
+27
+minutes
+59
+seconds
+or Leave jam
+### 🚀 The Sandbox is Officially OPEN!
+
+Open your favorite free AI chat, brainstorm a fun 2D mechanic, and start building! You have until Monday night to submit your web game.
+
+Since this is an open **Sandbox**, there is **no strict theme**—make whatever excites you! However, if you need a spark of inspiration, try combining one of these **optional modifiers**:
+
+* 🐾 **Unexpected Companion:** Include a tiny AI-inspired pet or helper.
+
+* 🔄 **One-Button Chaos:** The entire game is controlled with just a single mouse click or key.
+
+* 🕵️ **Hidden Truth:** Things aren't what they seem at first glance (like an X-ray scanner or a disguise!).
+
+Good luck, have fun, and don't forget to share your best AI prompts in your game description! 🎮✨
+
+Welcome to the Cozy AI 2D Sandbox! 🤖✨ 
+
+
+
+Want to make a game over the weekend, even if you don't know how to draw or write complex code from scratch? This jam is a stress-free creative sandbox where you team up with free AI tools (like Google Search AI, Gemini, ChatGPT, Claude, or free sprite/sound generators) to bring a fun 2D game to life!
+
+No strict themes, no elitism, and no paid subscriptions required. Just you, your ideas, and your AI co-pilot.
+
+🛠️ Rules & Guidelines
+
+• Use $0 / Free AI Tools: The main spirit of this jam is co-creating with accessible, free AI assistants for coding, brainstorming, art, or audio.
+
+• 2D & Web-Friendly: Build a 2D game (HTML5/WebGL browser builds are highly recommended so everyone can play with one click!).
+
+• Keep it Cozy & Safe: No NSFW, hateful, or offensive content.
+
+• Fresh or Updated: Starting from scratch is encouraged, but using free CC0 assets or your own base templates is totally fine.
+
+💡 Bonus Challenge (Optional, but fun!) 
+
+
+
+In your game's description on itch.io, share 1 or 2 of the funniest, weirdest, or most helpful prompts you used while making the game! Let's see how your AI co-pilot helped (or hallucinated) along the way.
+
+Have fun, experiment, and finish a game! 🎮"
+
+USER PREMISE FOLLOWS (SOURCE OF TRUTH):
+
+we want a 2D vector Lunar Lander
+but the mountains are all the financial markets in the world's historical graphs
+differing game events transfer you to
+1) different graph of A vs B exchanges, or stock markets
+2) for markets that aren't A vs B forex, we will use general indexes like NYSE but everybody's
+3) we will go as far back in history as they go so London stock exchange could go 1600's
+or dutch 1500's
+4) the center of the game will be vector graphics of
+A) lunar lander
+B) Vanguard (horizontal and vertical)
+C) something similar to Gyruss
+D) Section Z
+E) Zaxxon and Viewpoint
+yet all rendered the simplistic way that original Lunar Lander is
+F) Scramble and similar horizontal shooters
+
+the mountains in lunar lander are the stock market curve or foreign exchange curve
+which exchange we're on is clearly labeled and for what locale and what year and what month and what day and what time of day multiples of 15 minutes
+the rate of the game is variable based on events that are procedural meaning how fast the minutes go is how fast the horizontal scrolling is or other axis scrolling
+so again in any of the other contexts besides lunar lander, "the mountains are the exchange curve" is to be inventively morphed to what that means in those other contexts
+around the perimeter of the game where the HUD is, the raster-skin which is also 2D will depict historical events in the locale of the exchange that the level is, at the time and year and month and so on, that the graph is current for, like Werner Grun's Kulturfahrplan so you want a wide range of text and graphics that are inside jokes ESPECIALLY ECON or FINANCE EVENTS in world history that match the exact time of the graph especially big ones like 1929 stock crash in the U.S. any hyperinflations like the Pengo
+or Zimbabwe dollar, when selecting due to scope limitation pick really the interesting harsh-brutal events First then calmer ones
+the enemies and concepts in the game we want serious macroeconomic concepts
+we want serious edutainment Ramifications even though the core gameplay is to be almost as simple as the regular arcade games i mention
+so, create subsystems that have tallies and a proper roguelike set of powerups and even some floating SHMUP style powerups
+so card selections at various level clears or if they have enough currency to buy upgrades, that sort of thing
+maybe different currencies give different progress, like their inflation-adjusted values make a rich country locale's exchange points valuable for blasting aliens
+and then a poor countries doesn't do as much
+have sudden legislative events from real life if they go into effect and instantly create a market reaction, like this has a visual effect and game consequences
+bring in the full erudite advanced concepts of finance into the game as consequences but not in a way that makes the interface or commands cumbersome
+so bring genuine college-level up to doctorate level econ and business concepts into the game
+maybe NPCs outside the game field are affected and you only win if your NPCs your trying to help win, lets have side quests like that
+in a respectful way have real successful investors from the entirety of human history in it (warren buffett etc) make respectful or find existing correct-license assets
+for not just their portraits but for all concepts and entities in the game
+use polyitch and polyasset liberally but only in exact strictures of the game jam's rules
+
+make sure the (c) 2026 Douglas P Stoothoff copyright line is in the title screen
+make sure the copyright line has cascading letters animations that are different from every other prior DPS Phaser game project
+make sure to use the UBT+WASM+polyitch+polyasset pipeline that i always use as douglas p Stoothoff
+in the foregoing on a need-basis read all the playbooks in the playbook shelf in D:\DPS Phaser Projects\
+use real market forces or jargon especially weird jargon we don't usually hear
+give me an encyclopedia in the splash screens with the terminologies explained
+in the foregoing give that decent assets
+in the foregoing give me really clear tutorials that are demonstrative
+give the game full and robust mobile device support
+remember increment the version by 0.01 x the magnitude of the changes each release. the first one is 0.50 version
+remember every release has the 4 itch zips the Electron windows EXE and the full promo folder with all the screenshots for itch, gamejolt and steam
+remember to use the full splash screen system as depicted in Riders of the Nine planes
+in the foregoing that also means i want the music display system
+in the foregoing make the music display system have all the elements as in riders of the nine planes but aesthetic peculiar to THIS game
+in the foregoing pick at least 125 of Doug Stoothoff or Douglas P Stoothoff's tracks but priority relevant to money related or finance
+have one music track be specific to the high score list and the high score entry screen, the way i typically already do this
+make sure it has the full flow of a save state with (J)ourney key and a Pause menu and flow to enter their high scores 
+make sure you can get to the title screen directly from the pause screen
+make sure the browser doesn't intercept any keys used in the commands
+make sure the URL buttons in the music display system cleanly spawn the external streaming services appropriately without halting gameplay
+have the very gameplay structure itself be super sophisticated jokes about commerce and economics and financial history ITSELF
+make sure some NPCs are economic theorists and so on
+

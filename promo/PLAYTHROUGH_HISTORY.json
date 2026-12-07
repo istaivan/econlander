@@ -1,0 +1,49 @@
+{
+  "game": "EconLander",
+  "version": "0.50",
+  "takes": [
+    {
+      "take": 1,
+      "kind": "short-jam",
+      "command": "node tools/record_take.mjs",
+      "durationSeconds": 60.07,
+      "capture": "CDP screencast at 60 fps -> ffmpeg",
+      "result": "playable, but only one short leg and a pause beat; not the 5-minute evidence",
+      "pageErrors": 1
+    },
+    {
+      "take": 2,
+      "kind": "five-minute-human-tour",
+      "command": "LONG=1 LONG_SECONDS=286 node tools/record_take.mjs",
+      "durationSeconds": 33.5,
+      "frames": 2013,
+      "capture": "CDP screencast at 60 fps -> ffmpeg",
+      "result": "FAILED at 33.5 s: drawImage pageerror, CDP frames pinned at 2,013 for 70+ s, exit 1. The take never left leg 1 (stage amsterdam1602, score 32) and left a 16:9 master ffmpeg never finalised.",
+      "pageErrors": 1,
+      "status": "failed"
+    }
+  ],
+  "artifacts": {
+    "promo/v0.50/EconLander_Gameplay v0.50 - Y8 Itch GameJolt 1280 x 720.mp4": {
+      "bytes": 2883632,
+      "readable": false,
+      "probe": "ffprobe: moov atom not found — Invalid data found when processing input",
+      "note": "correct-looking size, unplayable file; must be re-cut, not uploaded"
+    },
+    "promo/v0.50/EconLander_Gameplay v0.50 - Y8 960 x 720.mp4": {
+      "bytes": 1933065,
+      "readable": true,
+      "durationSeconds": 30.267,
+      "frames": 1816,
+      "staticRuns": ["3.733-6.017", "6.017-8.567"],
+      "note": "playable 4:3 copy; 4.8 s of still frame inside the first nine seconds"
+    }
+  },
+  "phaseMarks": {
+    "file": "promo/v0.50/phase_marks.json",
+    "declares": { "end": 300, "long": true },
+    "verified": false,
+    "note": "Overstates a failed take; treat as void until a clean 300 s take writes it."
+  },
+  "designPass": "promo/PLAYTHROUGH_LEARNINGS.md §9 — six game changes the take exposed (threat readability, landing-band clutter, payout cadence, decisions vs shocks, render watchdog, type scale)."
+}

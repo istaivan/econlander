@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-07T17:01:29.442Z",
+  "live": {
+    "files": 427,
+    "bytes": 491953374,
+    "oggBytes": 304713771,
+    "opusBytes": 178290279,
+    "midiBytes": 2213645,
+    "midiFiles": 84,
+    "dataBytes": 4085501,
+    "jsBytes": 6453918,
+    "itchFiles": 295,
+    "itchBytes": 313663095,
+    "biggest": 9005014
+  },
+  "plan": {
+    "eras": {
+      "from": 16,
+      "to": 21
+    },
+    "sessions": {
+      "from": 912,
+      "to": 1197
+    },
+    "conditions": {
+      "from": 1,
+      "to": 8
+    },
+    "enemyKinds": {
+      "from": 18,
+      "to": 144
+    },
+    "friendlyPeople": {
+      "from": 9,
+      "to": 72
+    },
+    "nearProps": {
+      "from": 4,
+      "to": 32
+    },
+    "streetPlans": {
+      "from": 128,
+      "to": 1024
+    },
+    "ledgerEntries": {
+      "from": 147,
+      "to": 187
+    },
+    "ledgerLinks": {
+      "from": 0,
+      "to": 1496
+    },
+    "midiTracks": {
+      "from": 25,
+      "to": 200
+    },
+    "dpsTracks": {
+      "from": 132,
+      "to": 132
+    },
+    "storedRows": 296,
+    "logicalAssets": 3531,
+    "addMidiFiles": 116,
+    "addMidiBytes": 3056938.3333333335,
+    "addLedgerBytes": 76640,
+    "addCodeBytes": 560000,
+    "addVoiceBytes": 32000,
+    "addEraDataBytes": 180000,
+    "addCoinBytes": 0
+  },
+  "ratios": {
+    "conditions": "8.00",
+    "enemyKinds": "8.00",
+    "friendlyPeople": "8.00",
+    "nearProps": "8.00",
+    "streetPlans": "8.00",
+    "midiTracks": "8.00",
+    "dpsTracks": "1.00",
+    "ledgerEntries": "1.27",
+    "sessions": "1.31",
+    "eras": "1.31",
+    "plotNodes": "11.45"
+  },
+  "compression": {
+    "storedRows": 296,
+    "logicalAssets": 3531,
+    "ratio": 11.93,
+    "midiManifestBytes": 70716,
+    "midiEmbeddedUris": 0,
+    "midiFilesNow": 84,
+    "midiFilesTarget": 200
+  },
+  "projected": {
+    "itchBytes": 317568673.3333333,
+    "itchFiles": 411
+  },
+  "checks": [
+    {
+      "name": "itch bytes ≤ 500 MB",
+      "ok": true,
+      "detail": "317.6 MB of 500 MB"
+    },
+    {
+      "name": "itch files ≤ 950",
+      "ok": true,
+      "detail": "411 of 950"
+    },
+    {
+      "name": "largest file ≤ 200 MB",
+      "ok": true,
+      "detail": "9.0 MB"
+    },
+    {
+      "name": "DPS tracks frozen at 132",
+      "ok": true,
+      "detail": "132"
+    },
+    {
+      "name": "MIDI grew 8×",
+      "ok": true,
+      "detail": "25 → 200"
+    },
+    {
+      "name": "no new Ogg masters",
+      "ok": true,
+      "detail": "byte budget assumes zero new Ogg"
+    },
+    {
+      "name": "stored base rows ≤ 400",
+      "ok": true,
+      "detail": "296 rows for 3531 logical assets"
+    },
+    {
+      "name": "cross-product ≥ 8×",
+      "ok": true,
+      "detail": "11.9× logical/stored"
+    },
+    {
+      "name": "MIDI manifest, not base64",
+      "ok": true,
+      "detail": "0 embedded MIDI URIs · manifest 69 KB"
+    },
+    {
+      "name": "Malbolge win seal ≥ 8,000 lines",
+      "ok": true,
+      "detail": "31742 lines in 1 file(s)"
+    }
+  ],
+  "verdict": "PASS"
+}

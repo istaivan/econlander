@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-12-07T17:04:03.650Z",
+  "version": "0.72.0",
+  "progress": 100,
+  "blockers": [],
+  "items": [
+    {
+      "id": "content",
+      "weight": 8,
+      "label": "Twenty-one eras, 1,197 sessions, fifty-seven grammars",
+      "done": true,
+      "detail": "21 eras × 57 sessions = 1,197; every era draws every grammar once; warp between sessions in play"
+    },
+    {
+      "id": "music",
+      "weight": 10,
+      "label": "Music twins complete (Ogg + Opus)",
+      "done": true,
+      "detail": "132/132 Ogg · 132/132 Opus · 460.6 MB"
+    },
+    {
+      "id": "midi",
+      "weight": 6,
+      "label": "Public-domain MIDI layer integrated",
+      "done": true,
+      "detail": "84 curated PD/CC scores · 2.1 MB · house Moog · era-tied, midi --check"
+    },
+    {
+      "id": "blocked",
+      "weight": 4,
+      "label": "Blocked/vocal/political tracks absent from assets",
+      "done": true,
+      "detail": "132 DPS catalogue tracks survive the BLOCK/lyric/vocal/politics gates"
+    },
+    {
+      "id": "flow",
+      "weight": 8,
+      "label": "Play + screen-flow + win + warp + ladder + UI tests pass",
+      "done": true,
+      "detail": "playtest PASS · flowtest PASS · wintest PASS · uxtest PASS · moontest PASS · landtest PASS · warptest PASS · budget PASS · cards PASS · riders PASS · ladders PASS · gfx PASS"
+    },
+    {
+      "id": "perf",
+      "weight": 4,
+      "label": "Low-end frame rate measured",
+      "done": true,
+      "detail": "2 legs at 4× CPU · 45.2 fps · 33.8 fps · 1280×720"
+    },
+    {
+      "id": "modes",
+      "weight": 4,
+      "label": "All fifty-seven projections boot in isolated pages",
+      "done": true,
+      "detail": "57/57 grammars, no page errors"
+    },
+    {
+      "id": "promo",
+      "weight": 6,
+      "label": "Promo deck + mandatory 630×500 itch cover captured",
+      "done": true,
+      "detail": "106 screenshots · 4 videos · 1 mandatory ItchSize 630×500 cover in promo/v0.72 · all release folders filespec-clean · takes telemetry PASS"
+    },
+    {
+      "id": "docs",
+      "weight": 6,
+      "label": "Handoff, roadmap, receipts and store copy",
+      "done": true,
+      "detail": "8/8 required docs present"
+    },
+    {
+      "id": "zips",
+      "weight": 10,
+      "label": "Four itch/release archives cut (itch first)",
+      "done": true,
+      "detail": "EconLander-v0_72-itch.zip 287.7 MB · EconLander-v0_72.zip 2354.7 MB · EconLander-v0_72_ARCHIVE_FULL.zip 2627.8 MB · EconLander-v0_72-win-unpacked.zip 598.1 MB"
+    },
+    {
+      "id": "exe",
+      "weight": 10,
+      "label": "Electron Windows portable EXE built",
+      "done": true,
+      "detail": "EconLander-v0_72-win-portable.exe · 532.2 MB"
+    },
+    {
+      "id": "receipt",
+      "weight": 4,
+      "label": "Test receipt updated for the final build",
+      "done": true,
+      "detail": "final receipt written"
+    }
+  ],
+  "facts": {
+    "dpsTracks": 132,
+    "ogg": 132,
+    "opus": 132,
+    "midi": 84,
+    "concepts": 30,
+    "promoShots": 106,
+    "promoMain": 1,
+    "exe": "EconLander-v0_72-win-portable.exe",
+    "zips": [
+      {
+        "name": "EconLander-v0_72-itch.zip",
+        "parentPath": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026",
+        "path": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026"
+      },
+      {
+        "name": "EconLander-v0_72.zip",
+        "parentPath": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026",
+        "path": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026"
+      },
+      {
+        "name": "EconLander-v0_72_ARCHIVE_FULL.zip",
+        "parentPath": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026",
+        "path": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026"
+      },
+      {
+        "name": "EconLander-v0_72-win-unpacked.zip",
+        "parentPath": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026",
+        "path": "D:\\Dps phaser projects\\Bitcoin Lunar Lander Cozy AI 2D Sandbox Dec 2026"
+      }
+    ],
+    "sizes": {
+      "ogg": 304713771,
+      "opus": 178290279,
+      "midi": 2229723,
+      "nodeModules": 463316296,
+      "dist": 13144347073
+    },
+    "electronBuild": {
+      "status": "0",
+      "running": false
+    }
+  }
+}
